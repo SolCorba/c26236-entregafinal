@@ -1,6 +1,6 @@
 const KEY = "carrito";
 
-export const guardarCarrito = () => {
+export const guardarCarrito = (carrito) => {
     //Convertimos a JSON antes de guardar con stringify
     localStorage.setItem(KEY, JSON.stringify(carrito));
 };

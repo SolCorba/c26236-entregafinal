@@ -11,7 +11,7 @@ export const agregarAlCarrito = (producto) => {
 
     //usamos la función UI que actualiza el número en carrito
     actualizarContador(carrito);
-    mostrarMensaje("Producto agregado al carrito ✅");
+    mostrarMensaje("Producto agregado 🎉");
 };
 
 export const eliminarProducto = (indice) => {
@@ -24,11 +24,15 @@ export const eliminarProducto = (indice) => {
 
     //actualizamos el contador
     actualizarContador(carrito);
-    mostrarMensaje("Producto eliminado");
+    mostrarMensaje("Producto eliminado ✅");
 };
 
 export const vaciarCarrito = () => {
-    vaciarCarritoStorage();
-    actualizarContador([]);
-    mostrarMensaje("Carrito vaciado");
+    const confirmacion = confirm("¿Estás seguro de vaciar el carrito?");
+    if (confirmacion){
+        vaciarCarritoStorage();
+        actualizarContador([]);
+        mostrarMensaje("Carrito vaciado");
+        return;
+    }
 };
