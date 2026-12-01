@@ -58,6 +58,10 @@ h2 {
     padding: 1.6rem;
 }
 
+.btn:hover {
+    background-color: #dad8d8;
+}
+
 header, footer {
     background-color: #5C4374;
     color: #FBF3F5;
@@ -265,4 +269,76 @@ h3 {
 
 .cards p {
     text-align: center;
+}
+
+/* -------------------------------- */
+/*             CARRITO              */
+/* -------------------------------- */
+
+.contenedor-cards-carrito {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+
+    flex-wrap: wrap;
+}
+
+.cards-carrito {
+    width: 50rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding-right: 2rem;
+
+    img {
+        width: 25%;
+        /* height: 60rem; */
+        object-fit: cover;
+    }
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.acciones-carrito {
+    margin-top: 2rem;
+}
+
+.card-carrito-vacio {
+    width: 50rem;
+    border-radius: 1rem;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mensaje-carrito-vacio {
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* -------------------------------- */
+/*         MEDIA QUERIES            */
+/* -------------------------------- */
+
+@media (max-width: 600px) {
+    header,
+    footer {
+        flex-direction: column;
+    }
+
+    .header-nav,
+    .div-logo {
+        margin: 0;
+    }
 }
